@@ -1,0 +1,37 @@
+# Ignore everything by default, then keep only lab source/configuration files.
+*
+!*/
+
+# Repository metadata and notes
+!.gitignore
+!README.md
+
+# Keep source and project configuration
+!**/*.c
+!**/*.h
+!**/*.ioc
+!**/MDK-ARM/*.uvprojx
+!**/MDK-ARM/*.uvoptx
+!**/MDK-ARM/*.sct
+!**/MDK-ARM/startup*.s
+!tmp/task3_protocol_test.c
+
+# Exclude vendor libraries, generated build output, local repos, and bulky docs.
+**/.git/
+**/Drivers/
+**/MDK-ARM/*/
+**/MDK-ARM/RTE/
+**/MDK-ARM/*.uvguix*
+**/MDK-ARM/*.lst
+**/MDK-ARM/*.o
+**/MDK-ARM/*.d
+**/MDK-ARM/*.axf
+**/MDK-ARM/*.hex
+**/MDK-ARM/*.map
+**/MDK-ARM/*.htm
+**/MDK-ARM/*.lnp
+**/MDK-ARM/*.dep
+**/MDK-ARM/*.iex
+**/MDK-ARM/*.scvd
+*.pdf
+*.exe
